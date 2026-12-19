@@ -10,7 +10,7 @@ $$
 \sup_n \sum_{T\in Q_n}(\sup_T u-\inf_T u)^2=\infty.
 $$
 
-This asserts an unbounded supremum, not convergence to infinity. It does not prove or refute the Cannon conjecture.
+This asserts an unbounded supremum, not convergence to infinity.
 
 ## Proof and verification
 
